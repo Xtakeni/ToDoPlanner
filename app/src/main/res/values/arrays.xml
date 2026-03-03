@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Массив статусов -->
+    <string-array name="status_array">
+        <item>Выполняется</item>
+        <item>Завершено</item>
+        <item>Ожидает</item>
+        <item>Отменено</item>
+    </string-array>
+
+    <!-- Массив приоритетов -->
+    <string-array name="priority_array">
+        <item>Критический</item>
+        <item>Высокий</item>
+        <item>Средний</item>
+        <item>Низкий</item>
+    </string-array>
+</resources>
